@@ -4,6 +4,8 @@
 
 <h1 align="center">iCloud Sync Assistant</h1>
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 <p align="center">
   A small Mac app with one big <b>Sync Now</b> button. It wakes up iCloud and shows in plain English whether anything is stopping your Mac and iPhone from staying in sync.
 </p>
